@@ -46,10 +46,11 @@ un 1 por cada 0...
 
 <p align="center">
   <a href="https://github.com/angelitogar">
-    <img src="https://img.shields.io/badge/GitHub-angelitogar-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-angelitogar-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.instagram.com/angelito.garr/">
-    <img src="https://img.shields.io/badge/Instagram-angelito.garr-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  &nbsp;
+  <a href="https://instagram.com/angelito.garr">
+    <img src="https://img.shields.io/badge/Instagram-angelito.garr-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
 
