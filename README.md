@@ -8,10 +8,9 @@
 
 ## Runtime notes
 
-<pre><code>ROLE        = Frontend or full-stack engineer
+<pre><code>ROLE        = Student of Computer Science at UNAM
 LOCATION    = Ciudad de México
 PUBLIC_REPOS = 5
-COMMUNITY   = 0 followers</code></pre>
 
 un 1 por cada 0...
 
@@ -44,15 +43,12 @@ un 1 por cada 0...
 ## Contact me!
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=angelitogar&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178502478%3Fu%3D2c27581368ff4090c30173656dd9e18a373d611a%26v%3D4" alt="angelitogar social visual" />
+  <a href="https://github.com/angelitogar">
+    <img src="https://img.shields.io/badge/GitHub-angelitogar-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://instagram.com/angelito.garr">
+    <img src="https://img.shields.io/badge/Instagram-angelito.garr-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
 </p>
-
-<a href="https://github.com/angelitogar">GitHub</a>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=angelitogar&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178502478%3Fu%3D2c27581368ff4090c30173656dd9e18a373d611a%26v%3D4" alt="angelitogar social visual" />
-</p>
-
-<a href="https://instagram.com/angelito.garr">Instagram</a>
-
+  
 <p align="center"><sub>Angel García · Backend profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
