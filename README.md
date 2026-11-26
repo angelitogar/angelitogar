@@ -12,7 +12,8 @@
 LOCATION    = Ciudad de México
 PUBLIC_REPOS = 5
 LANGUAGES = English (C1) & Spanish
-
+</code></pre>
+  
 un 1 por cada 0...
 
 ## Service toolkit
@@ -45,11 +46,10 @@ un 1 por cada 0...
 
 <p align="center">
   <a href="https://github.com/angelitogar">
-    <img src="https://img.shields.io/badge/GitHub-angelitogar-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-angelitogar-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  &nbsp;
-  <a href="https://instagram.com/angelito.garr">
-    <img src="https://img.shields.io/badge/Instagram-angelito.garr-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <a href="https://www.instagram.com/angelito.garr/">
+    <img src="https://img.shields.io/badge/Instagram-angelito.garr-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
 
