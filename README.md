@@ -45,10 +45,6 @@ un 1 por cada 0...
 ## Open a channel
 
 <p align="center">
-  <a href="https://github.com/angelitogar">
-    <img src="https://img.shields.io/badge/GitHub-angelitogar-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
   <a href="https://instagram.com/angelito.garr">
     <img src="https://img.shields.io/badge/Instagram-angelito.garr-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
